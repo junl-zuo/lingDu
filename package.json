@@ -1,0 +1,52 @@
+{
+  "name": "lingdu-reader",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "灵读（LingDu）— 灵笔（LingBi）姊妹项目，iOS/Android（手机+平板）跨平台全格式离线阅读器",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host",
+    "wifi-server": "node server/wifi-transfer.mjs",
+    "cap:sync": "npx cap sync",
+    "cap:add:ios": "npx cap add ios",
+    "cap:add:android": "npx cap add android",
+    "cap:open:ios": "npx cap open ios",
+    "cap:open:android": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor-community/text-to-speech": "^6.1.0",
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/app": "^7.1.2",
+    "@capacitor/core": "^7.2.0",
+    "@capacitor/filesystem": "^7.1.2",
+    "@capacitor/ios": "^7.6.11",
+    "@capacitor/preferences": "^7.0.1",
+    "@capacitor/share": "^7.0.4",
+    "@capacitor/splash-screen": "^7.0.5",
+    "@capacitor/status-bar": "^7.0.1",
+    "dexie": "^4.0.11",
+    "dompurify": "^3.2.5",
+    "highlight.js": "^11.11.1",
+    "jszip": "^3.10.2",
+    "lucide-react": "^0.511.0",
+    "mammoth": "^1.9.0",
+    "marked": "^15.0.12",
+    "pdfjs-dist": "^4.10.38",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.2.0",
+    "@tailwindcss/vite": "^4.1.7",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.5",
+    "@vitejs/plugin-react": "^4.5.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

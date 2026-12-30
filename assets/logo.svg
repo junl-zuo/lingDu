@@ -1,0 +1,38 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e173f" />
+      <stop offset="100%" stop-color="#0b0917" />
+    </linearGradient>
+    <linearGradient id="ribbon" x1="190" y1="220" x2="860" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38e8ff" />
+      <stop offset="50%" stop-color="#8b6bff" />
+      <stop offset="100%" stop-color="#f5b878" />
+    </linearGradient>
+    <linearGradient id="flame" x1="512" y1="160" x2="512" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8cf9ff" />
+      <stop offset="100%" stop-color="#8b6bff" />
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)" />
+  <path
+    d="M224 400C224 372 246 352 274 355C358 365 442 394 499 448V768C438 718 352 691 266 683C242 680 224 661 224 637V400Z"
+    stroke="url(#ribbon)"
+    stroke-width="44"
+    stroke-linejoin="round"
+    fill="url(#ribbon)"
+    fill-opacity="0.16"
+  />
+  <path
+    d="M800 400C800 372 778 352 750 355C666 365 582 394 525 448V768C586 718 672 691 758 683C782 680 800 661 800 637V400Z"
+    stroke="url(#ribbon)"
+    stroke-width="44"
+    stroke-linejoin="round"
+    fill="url(#ribbon)"
+    fill-opacity="0.16"
+  />
+  <path
+    d="M512 168C547 227 582 266 582 310C582 349 550 379 512 379C474 379 442 349 442 310C442 266 477 227 512 168Z"
+    fill="url(#flame)"
+  />
+</svg>
